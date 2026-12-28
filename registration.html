@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Register | Sklassics Quiz</title>
+
+    <!-- Connecting Existing CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="register-page">
+
+    <!-- HEADER -->
+    <header class="site-header">
+  <header class="navbar">
+    <div class="container nav-container">
+     <a href="#home" class="logo" aria-label="Sklassics Home">
+    <img src="https://sklassicsprep.com/src/assets/logo.png" alt="Sklassics Logo">
+</a>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="https://sklassicsprep.com/about">About</a>
+        <a href="https://sklassicsprep.com/contact">Contact</a>
+        <a href="https://sklassicsprep.com/register" 
+           class="btn-gradient-sm">
+           Login
+        </a>
+        <a href="registration.html"
+           class="btn-gradient-sm">
+           Register
+         </a>
+      </nav>
+    </div>
+  </header>
+
+        
+
+    </header>
+
+
+    <!-- REGISTRATION SECTION -->
+
+    <main class="register-container">
+
+        <div class="register-card">
+
+            <div class="register-heading">
+
+                <h2 class="register-title">
+                    Create your Sklassics Quiz account
+                </h2>
+
+                <p class="register-subtitle">
+                    Start your learning journey. Enjoy a
+                    <span>2-day</span>  free trial!
+                </p>
+
+            </div>
+
+
+            <form id="registration-form">
+
+                <div class="register-grid">
+
+
+                    <!-- FULL NAME -->
+
+                    <div class="form-group">
+
+                        <label>Full Name *</label>
+
+                        <input type="text"
+                               placeholder="Enter full name"
+                               required>
+
+                    </div>
+
+
+                    <!-- CONTACT -->
+
+                    <div class="form-group">
+
+                        <label>Contact *</label>
+
+                        <input type="tel"
+                               placeholder="Enter mobile number"
+                               required>
+
+                    </div>
+
+
+                    <!-- EMAIL -->
+
+                    <div class="form-group">
+
+                        <label>Email *</label>
+
+                        <input type="email"
+                               placeholder="Enter email address"
+                               required>
+
+                    </div>
+
+
+                    <!-- SCHOOL -->
+
+                    <div class="form-group">
+
+                        <label>School / College / Institution *</label>
+
+                        <input type="text"
+                               placeholder="Enter school, college or institution name"
+                               required>
+
+                    </div>
+
+
+                    <!-- COLLEGE CODE -->
+
+                    <div class="form-group">
+
+                        <label>College Code</label>
+
+                        <input type="text"
+                               placeholder="Enter your college code">
+
+                    </div>
+
+
+                    <!-- INSTITUTION TYPE -->
+
+                    <div class="form-group">
+
+                        <label>Institution Type *</label>
+
+                        <select required>
+
+                            <option value="">-- Select Institution Type --</option>
+
+                            <option>School</option>
+                            <option>College</option>
+                            <option>University</option>
+                            <option>Coaching Institute</option>
+                            <option>Other</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- DEPARTMENT -->
+
+                    <div class="form-group">
+
+                        <label>Department / Major</label>
+
+                        <input type="text"
+                               placeholder="Example: CSE, ECE, Mechanical">
+
+                    </div>
+
+
+                    <!-- CLASS -->
+
+                    <div class="form-group">
+
+                        <label>Class / Course Year *</label>
+
+                        <select required>
+
+                            <option value="">-- Select Class / Course Year --</option>
+
+                            <option>1st Year</option>
+                            <option>2nd Year</option>
+                            <option>3rd Year</option>
+                            <option>4th Year</option>
+                            <option>Other</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- STREAM -->
+
+                    <div class="form-group">
+
+                        <label>Stream</label>
+
+                        <select>
+
+                            <option value="">-- Select Stream --</option>
+
+                            <option>Science</option>
+                            <option>Commerce</option>
+                            <option>Arts</option>
+                            <option>Engineering</option>
+                            <option>Medical</option>
+                            <option>Other</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- CURRENT YEAR -->
+
+                    <div class="form-group">
+
+                        <label>Current Year</label>
+
+                        <input type="text"
+                               placeholder="Example: Final Year">
+
+                    </div>
+
+
+                    <!-- GRADUATION YEAR -->
+
+                    <div class="form-group">
+
+                        <label>Graduation / Passing Out Year</label>
+
+                        <input type="number"
+                               placeholder="Example: 2027">
+
+                    </div>
+
+
+                    <!-- CITY -->
+
+                    <div class="form-group">
+
+                        <label>City *</label>
+
+                        <input type="text"
+                               placeholder="Enter city"
+                               required>
+
+                    </div>
+
+
+                    <!-- STATE -->
+
+                    <div class="form-group">
+
+                        <label>State *</label>
+
+                        <input type="text"
+                               placeholder="Enter state"
+                               required>
+
+                    </div>
+
+
+                    <!-- GENDER -->
+
+                    <div class="form-group">
+
+                        <label>Gender</label>
+
+                        <select>
+
+                            <option value="">Select Gender</option>
+
+                            <option>Male</option>
+                            <option>Female</option>
+                            <option>Other</option>
+                            <option>Prefer not to say</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- DATE OF BIRTH -->
+
+                    <div class="form-group">
+
+                        <label>Date of Birth *</label>
+
+                        <input type="date" required>
+
+                    </div>
+
+
+                    <!-- PREFERRED CATEGORIES -->
+
+                    <div class="form-group">
+
+                        <label>Preferred Categories</label>
+
+                        <input type="text"
+                               placeholder="Example: JEE, NEET, Python, Data Science">
+
+                    </div>
+
+
+                    <!-- HOW DID YOU HEAR -->
+
+                    <div class="form-group">
+
+                        <label>How did you hear about us?</label>
+
+                        <select>
+
+                            <option value="">-- Select Option --</option>
+
+                            <option>Google</option>
+                            <option>Social Media</option>
+                            <option>Friends</option>
+                            <option>College</option>
+                            <option>Other</option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SUBMIT BUTTON -->
+
+                <button type="submit" class="register-submit">
+
+                    Send OTP
+
+                </button>
+
+
+                <p class="register-login">
+
+                    Already have an account?
+
+                    <a href="index.html">Login</a>
+
+                </p>
+
+            </form>
+
+        </div>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
